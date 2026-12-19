@@ -1,6 +1,8 @@
-# FigSplitEQ 1.3.1
+# FigSplitEQ 1.4.0
 
 FigSplitEQ lets you EQ the attack and sustain of a sound separately. Bring out a snare hit while softening the ring, or add definition to a bass line without thinning the low end.
+
+Version 1.4.0 improves separation before sharp hits, steadies Auto Gain on soloed transients and reduces CPU spikes in Linear mode. The library now includes **120 presets across 12 categories**. All 70 original presets are still available.
 
 The same installer includes a **14-day trial** and Moonbase activation. The trial starts when the plug-in first loads, which may happen during a DAW scan. No sign-in is required for the trial. After it expires, audio passes through unprocessed until you activate a license.
 
