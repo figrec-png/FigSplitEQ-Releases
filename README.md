@@ -1,8 +1,16 @@
-# FigSplitEQ 1.4.0
+# FigSplitEQ 1.4.1
 
 FigSplitEQ lets you EQ the attack and sustain of a sound separately. Bring out a snare hit while softening the ring, or add definition to a bass line without thinning the low end.
 
-Version 1.4.0 improves separation before sharp hits, steadies Auto Gain on soloed transients and reduces CPU spikes in Linear mode. The library now includes **120 presets across 12 categories**. All 70 original presets are still available.
+## Rust in the Machine
+
+Five new track presets bring the factory library to **125 presets** plus Init. Open **Factory → Rust in the Machine** in the plug-in and choose a track.
+
+- **Pulse Kick** adds punch around 89 Hz. **Bass** clears space for it in the low mids.
+- **Rust Piston** shapes the low synth pulse. **Wire Rhythm** uses dynamic EQ at 110 Hz and 4.4 kHz.
+- **Main Output** lifts the low and high shelves and softens the sustained mids.
+
+**EQ only** and the preset arrows recall these five curves at 0 dB output. **Match song levels** recalls the original output trims. Check your meters before selecting Pulse Kick (+9.75 dB) or Wire Rhythm (+4.86 dB). All 120 previous presets remain available.
 
 The same installer includes a **14-day trial** and Moonbase activation. The trial starts when the plug-in first loads, which may happen during a DAW scan. No sign-in is required for the trial. After it expires, audio passes through unprocessed until you activate a license.
 
